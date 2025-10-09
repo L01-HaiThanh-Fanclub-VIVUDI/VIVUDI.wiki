@@ -122,3 +122,118 @@ The MVP focuses on delivering the simplest yet most meaningful experience for tr
 | **Onboarding** | Helps new users understand the app’s value quickly — “find chill or interesting places nearby.” A good onboarding flow improves user retention, communicates the app’s core purpose, and positions it as a personal experience companion, not just another map app. | Reduces drop-off after first use and increases user comprehension of app value within the first session. |
 | **Login / Logout** | Provides a simple way to identify users and manage basic session control. | Allows basic user identification, ensuring valid data and preventing anonymous. |
 | **Daily Random Suggestion Button** | Motivates users to open the app daily with a fun element of surprise — a new random suggestion each day. This fosters habit formation and keeps the experience fresh and exciting, setting it apart from static map apps. | Increases daily active users and builds emotional connection — users will open the app for inspiration, not just navigation. |
+
+# User Flow Design — ViVuDi MVP
+
+This document outlines the main **user flows** of the ViVuDi MVP, based on the selected core features.  
+Each flow describes how users interact with the app from entry to exit, focusing on simplicity, engagement, and community participation.
+
+---
+
+## 1. Interactive Map + Minimal Place Info Popup + Voting
+
+<img width="966" height="959" alt="Minimal Place Info Popup" src="https://github.com/user-attachments/assets/78e10f03-0dad-4e31-9c27-3608e67ae93b" />
+
+### Purpose
+This flow represents the core interaction loop of ViVuDi — exploring nearby destinations through an interactive map.  
+It captures how users engage with the heart of the app, from browsing local markers to viewing place info and contributing feedback.
+
+### Flow Description
+1. **Start / First Use**
+   - If first session → Redirect to **Onboarding Flow**  
+   - If returning user → Go directly to **Interactive Map**
+2. **See Map**
+   - The user lands on the map showing nearby markers (destinations)
+3. **Tap on a Marker**
+   - Each marker represents a real nearby destination
+4. **View Minimal Info Popup**
+   - Popup includes:  
+     - Image  
+     - Short description  
+     - Rating  
+     - Optional short reel video
+5. **User Interaction Options**
+   - View Info — Read a concise overview of the place  
+   - Watch Reels — Watch a short video about the location  
+   - Vote — Contribute to the community rating
+6. **End**
+   - Interaction data (votes, views) are recorded for insights
+
+### Key Outcome
+Encourages spontaneous exploration while gathering authentic community-driven insights — defining ViVuDi as a **social, map-first discovery app**.
+
+---
+
+## 2. Daily Random Suggestion Flow
+
+<img width="1040" height="660" alt="Daily Random Suggestion" src="https://github.com/user-attachments/assets/1f97bff3-e3fe-47c4-a5ac-2753db6db66f" />
+
+### Purpose
+Boosts daily engagement by offering surprise-based discovery.  
+Users get a random nearby suggestion each day, fostering curiosity and repeat app usage.
+
+### Flow Description
+1. **Start → Home Page**
+   - User opens the app and lands on the home screen
+2. **Tap “Daily Random Suggestion”**
+   - System randomly selects a nearby verified place
+3. **View Suggested Place**
+   - Card shows: image, short info, and rating
+   - Includes a “See on Map” button
+4. **User Choices**
+   - Tap “See on Map” → Redirect to the map focused on that location  
+   - Close card → Return to home
+5. **End**
+
+### Key Outcome
+Strengthens **habit formation** and **daily active usage**, setting ViVuDi apart from static map apps.
+
+---
+
+## 3. Login / Authentication Flow
+
+<img width="1200" height="980" alt="Login" src="https://github.com/user-attachments/assets/99b5ef52-7d75-4e82-8239-133676b76732" />
+
+### Purpose
+Provides lightweight authentication for valid user identification, voting access, and personalized tracking.
+
+### Flow Description
+1. **Start → “Login via Google”**
+2. **Decision Point: Already a Member?**
+   - Yes → Proceed to **Google Authentication**
+   - No → Enter email to register
+3. **Enter Email → Receive OTP**
+   - System sends OTP for verification
+4. **Enter OTP → Check Validity**
+   - Valid → Proceed to app  
+   - Invalid → Retry step
+5. **End**
+   - Successful login redirects user to **Interactive Map**
+
+### Key Outcome
+Balances **convenience** and **data security**, ensuring smooth onboarding and consistent user tracking.
+
+---
+
+## 4. Onboarding Flow
+
+<img width="1120" height="500" alt="Onboaring" src="https://github.com/user-attachments/assets/e4ce2f21-417e-4cc9-abf2-5f348b3c3007" />
+
+### Purpose
+Introduces first-time users to ViVuDi’s core value: discovering nearby, authentic destinations shared by real people.  
+Improves user comprehension and first-session retention.
+
+### Flow Description
+1. **Start → First Launch**
+   - User opens the app for the first time
+2. **Onboarding Slides**
+   - “Interesting places nearby”
+   - “Watch real reels from other travelers”
+   - “Get a random suggestion every day”
+3. **User Options**
+   - Proceed to **Explore Nearby Places**
+   - Try **Daily Random Suggestion** immediately
+4. **End**
+
+### Key Outcome
+Users clearly understand the app’s purpose and next step, improving early retention.
