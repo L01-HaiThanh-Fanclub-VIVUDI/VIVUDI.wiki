@@ -7,7 +7,7 @@
 
 ## Why These Features Are Chosen for the First Release (MVP)
 
-The MVP focuses on delivering **the simplest yet most meaningful experience** for travelers discovering nearby places. Each selected feature serves a clear purpose in establishing the app’s identity and daily usability.
+The MVP focuses on delivering the simplest yet most meaningful experience for travelers discovering nearby places. Each selected feature serves a clear purpose in establishing the app’s identity and daily usability.
 
 | Feature | Reason for Inclusion | Expected Impact |
 |----------|---------------------|------------------|
