@@ -3,7 +3,7 @@
 
 ## Impact-Effort Matrix
 
-![Impact-Effort Matrix](https://github.com/user-attachments/assets/897efa10-a73a-4744-821e-7269f983c351)
+![Impact-Effort Matrix](https://github.com/user-attachments/assets/c91e9780-f7cb-4b92-980f-8e0703e1f857)
 
 ## Why These Features Are Chosen For The First Release (MVP)
 
