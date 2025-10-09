@@ -5,7 +5,7 @@
 
 ![Impact-Effort Matrix](https://github.com/user-attachments/assets/897efa10-a73a-4744-821e-7269f983c351)
 
-## Why These Features Are Chosen for the First Release (MVP)
+## Why These Features Are Chosen For The First Release (MVP)
 
 The MVP focuses on delivering the simplest yet most meaningful experience for travelers discovering nearby places. Each selected feature serves a clear purpose in establishing the app’s identity and daily usability.
 
