@@ -1,8 +1,10 @@
 # Project Overview
 
-## Project Name: ViVuDi
+## Project Name
+ViVuDi
 
-## Slogan: "Real People. Real Places. Real-Time"
+## Slogan
+"Real People. Real Places. Real-Time"
 
 ## Short Description
 
